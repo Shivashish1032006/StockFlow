@@ -1,0 +1,5 @@
+{
+  "name": "StockFlow — Inventory Intelligence",
+  "description": "Full-stack inventory, supplier, order, batch expiry, anomaly detection, and profit analytics workspace.",
+  "requestFramePermissions": []
+}
